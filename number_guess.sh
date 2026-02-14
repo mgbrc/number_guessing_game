@@ -22,6 +22,11 @@ echo "Guess the secret number between 1 and 1000:"
 while true; do
   read GUESS
   ((NUMBER_OF_GUESSES++))
+  if ! [[ $GUESS =~ ^[0-9]+$ ]]; then
+  echo "That is not an integer, guess again:"
+  continue
+fi
+
   if [[ $GUESS -lt $SECRET ]]; then
     echo "It's higher than that, guess again:"
   elif [[ $GUESS -gt $SECRET ]]; then
