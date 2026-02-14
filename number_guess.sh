@@ -16,4 +16,5 @@ else
   echo "Welcome, $USERNAME! It looks like this is your first time here."
 fi
 
-
+SECRET=$(( RANDOM % 1000 + 1 ))
+NUMBER_OF_GUESSES=0
